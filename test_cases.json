@@ -1,0 +1,18 @@
+{
+  "two-sum": [
+    {
+      "input": "3, 5",
+      "expected": "8"
+    },
+    {
+      "input": "-1, 10",
+      "expected": "9"
+    }
+  ],
+  "reverse-string": [
+    {
+      "input": "'hello'",
+      "expected": "olleh"
+    }
+  ]
+}
